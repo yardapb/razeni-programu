@@ -2,11 +2,11 @@
 
 Aplikace pro Android, která seřadí seznam programů vyexportovaný z televize na USB disk.
 
-**[Stáhnout aplikaci (APK)](https://github.com/yardapb/razeni-programu/raw/main/aktualizace/Razeni_programu_1.1.apk)** – Android 7 nebo novější
+**[Stáhnout aplikaci (APK)](https://github.com/yardapb/razeni-programu/raw/main/aktualizace/Razeni_programu_1.2.apk)** – Android 7 nebo novější
 
 1. APK stáhněte do telefonu a při instalaci povolte instalaci z neznámého zdroje.
 2. V televizi vyexportujte seznam programů na USB disk a připojte ho k telefonu přes OTG.
-3. V aplikaci seznam otevřete, seřaďte a uložte zpět na USB. Pak ho v televizi importujte.
+3. Aplikace na disku najde nejnovější seznam. Otevřete ho, seřaďte a uložte zpět na USB. Pak ho v televizi importujte.
 
 Umí seznamy ze Samsungu a Sencoru (`Channel_list….zip`) a z LG (`GlobalClone….TLL`). Úpravy seznamů jsou na vlastní riziko, původní soubor si aplikace sama zálohuje.
 
