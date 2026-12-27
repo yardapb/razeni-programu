@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apk": "Razeni_programu_1.6.apk",
-  "sha256": "b708869ea53879dc6ba704259d25733b654050ad58b3486d4504712e8bae2335",
-  "notes": "Nově umí televize Sony s Android TV: soubor sdb.xml načte, seřadí a uloží zpět na USB. Import do televize zatím není vyzkoušený, původní soubor si nechte."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apk": "Razeni_programu_1.7.apk",
+  "sha256": "28df0c706ac45f2cab72779e24877dd4dc466d55a16e9e0fb9159d2797fced55",
+  "notes": "Nově starší televize Samsung (.scm), starší LG (xx….TLL) a Hisense. Kratší obrazovky s rozklikávacími částmi. Zálohy původních seznamů jsou skryté a dají se smazat."
 }
