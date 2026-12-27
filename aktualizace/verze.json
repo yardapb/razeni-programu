@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apk": "Razeni_programu_1.7.apk",
-  "sha256": "28df0c706ac45f2cab72779e24877dd4dc466d55a16e9e0fb9159d2797fced55",
-  "notes": "Nově starší televize Samsung (.scm), starší LG (xx….TLL) a Hisense. Kratší obrazovky s rozklikávacími částmi. Zálohy původních seznamů jsou skryté a dají se smazat."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apk": "Razeni_programu_1.8.apk",
+  "sha256": "ce0cc2a5c2cf09ec02d6cd8b8212d372a552f2c9010eb162106a25709722f9a8",
+  "notes": "Nově Philips (celá složka ChannelMap nebo Repair), Panasonic Viera (svl.db, svl.bin) a Grundig (dvbc_config.xml)."
 }
