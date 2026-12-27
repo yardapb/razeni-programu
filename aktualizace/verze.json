@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "Razeni_programu_1.5.apk",
-  "sha256": "241afde5a5d9ac8912c066798ccbe501dc2bade78d906edbeee069cf1de51084",
-  "notes": "Nové pořadí bez karty: volné programy jsou na číslech 1 až 42, programy k ověření na 50 až 74, kódované od 100. Vlastní šablony se nemění."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "Razeni_programu_1.6.apk",
+  "sha256": "b708869ea53879dc6ba704259d25733b654050ad58b3486d4504712e8bae2335",
+  "notes": "Nově umí televize Sony s Android TV: soubor sdb.xml načte, seřadí a uloží zpět na USB. Import do televize zatím není vyzkoušený, původní soubor si nechte."
 }
